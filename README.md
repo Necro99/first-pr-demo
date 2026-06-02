@@ -2,11 +2,11 @@
 
 A small utility library for common string operations.
 
-## Funcions
+## Functions
 
 - `reverse(s)` — reverses a string
-- `is_palindrome(s)` — checks wether a string is a palindrome
-- `capitalize_words(s)` — capitalises every word in a sentance
+- `is_palindrome(s)` — checks whether a string is a palindrome
+- `capitalize_words(s)` — capitalises every word in a sentence
 
 ## Usage
 
@@ -18,7 +18,7 @@ print(is_palindrome("racecar"))   # True
 print(capitalize_words("hello world"))  # "Hello World"
 ```
 
-## Instalation
+## Installation
 
 ```bash
 pip install -e .
